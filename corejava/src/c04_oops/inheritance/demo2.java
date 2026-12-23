@@ -12,8 +12,8 @@ public class demo2 {
                     System.out.println("This is the method 2");
                     super.ExistingMethod();
                 }
-                /*Parent child = new Parent();
-                child.ExistingMethod();*/
+                /*Parent work = new Parent();
+                work.ExistingMethod();*/
 
 
          }

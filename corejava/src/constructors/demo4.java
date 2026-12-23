@@ -15,7 +15,7 @@ public class demo4 {
     class CHILD extends demo4 {
         CHILD() {
             super();// java automatically calls
-            System.out.println("I am child");
+            System.out.println("I am work");
 
         }
 

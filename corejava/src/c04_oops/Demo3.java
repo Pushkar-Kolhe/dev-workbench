@@ -17,7 +17,7 @@ public class Demo3 {
                 System.out.println("Child m2");
             }
             void commonMethod(){
-                System.out.println("commonMethod of child");
+                System.out.println("commonMethod of work");
             }
         }
 

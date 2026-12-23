@@ -17,7 +17,7 @@ public class Demo2 {
                 System.out.println("Child m2");
             }
             void commonMethod(){
-                System.out.println("commonMethod of child");
+                System.out.println("commonMethod of work");
             }
         }
         Parent1 pc = new Child1();
@@ -58,7 +58,7 @@ public class Demo2 {
             Child child = new Child(); // case.02
             child.m1();//parent
             child.m2();//overriden method
-            child.m3();//child
+            child.m3();//work
         }
     }
 
@@ -92,7 +92,7 @@ public class Demo2 {
             Child child = new Child(); // case.02
             child.m1();//parent
             child.m2();//overriden method
-            child.m3();//child
+            child.m3();//work
         }
     }
 }
