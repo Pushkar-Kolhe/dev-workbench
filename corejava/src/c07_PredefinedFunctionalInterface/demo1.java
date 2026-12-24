@@ -21,7 +21,7 @@ public class demo1 {
         //01. Predicate
         Predicate<Student> p = s -> s.id > 100;
         /* p is reference of predicate */
-        /*s is just demo1 temporary reference here */
+        /*s is just Encapsulation temporary reference here */
         System.out.println("Predicate :" + p.test(student));
 
         //02. BiPredicate

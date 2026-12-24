@@ -1,4 +1,5 @@
 package FourPillarsofOOPS.Inheritance;
 
-public class demo1 {
+public class immutable {
+
 }

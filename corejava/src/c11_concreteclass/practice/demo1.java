@@ -20,7 +20,7 @@ class Main {
 
     public static void main(String[] args) {
 
-        // demo1 d = new demo1(); // Compilation error
+        // Encapsulation d = new Encapsulation(); // Compilation error
 
         car c = new car();
 
