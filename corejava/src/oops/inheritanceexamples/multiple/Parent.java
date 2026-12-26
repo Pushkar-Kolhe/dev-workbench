@@ -1,7 +1,7 @@
 package oops.inheritanceexamples.multiple;
 
-//public class Parent {}        DIAMOND PROBLEM
-//class B extends Parent{}       no class support only interface
+//public class GrandParent {}        DIAMOND PROBLEM
+//class B extends GrandParent{}       no class support only interface
 //class C extends A,B{}
 
 

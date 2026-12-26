@@ -5,7 +5,7 @@ public class demo4 {
     // CONSTRUCTOR CHAINING
 
     demo4() {
-        System.out.println("Parent class");
+        System.out.println("GrandParent class");
     }
 
     void display() {

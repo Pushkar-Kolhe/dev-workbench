@@ -12,7 +12,7 @@ public class demo2 {
                     System.out.println("This is the method 2");
                     super.ExistingMethod();
                 }
-                /*Parent work = new Parent();
+                /*GrandParent work = new GrandParent();
                 work.ExistingMethod();*/
 
 

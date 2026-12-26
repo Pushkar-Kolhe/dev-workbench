@@ -1,6 +1,6 @@
 package oops.inheritanceexamples.hybrid;
 
-public class HybridStudent {    // (Parent class)
+public class HybridStudent {    // (GrandParent class)
 
     //COMBINATION OF MULTIPLE AND ANY OTHER WE USEING HIERARCHICAL
 

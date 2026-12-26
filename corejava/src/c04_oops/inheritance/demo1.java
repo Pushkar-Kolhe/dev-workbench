@@ -5,7 +5,7 @@ public class demo1 {
 
         class Parent{
               void method1(){
-                System.out.println("Parent class method1");
+                System.out.println("GrandParent class method1");
             }
         }
         class Child extends Parent{

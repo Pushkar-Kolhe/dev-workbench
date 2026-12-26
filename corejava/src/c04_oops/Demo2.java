@@ -5,7 +5,7 @@ public class Demo2 {
         class Parent1{
             int commonVariable = 100;
             void m1(){
-                System.out.println("Parent m1");
+                System.out.println("GrandParent m1");
             }
             void commonMethod(){
                 System.out.println("commonMethod of parent");
@@ -33,10 +33,10 @@ public class Demo2 {
             class Parent{
 
                 void m1(){
-                    System.out.println("Parent m1");
+                    System.out.println("GrandParent m1");
                 }
                 void m2(){
-                    System.out.println(" Parent class method m2");
+                    System.out.println(" GrandParent class method m2");
 
                 }
 
@@ -67,10 +67,10 @@ public class Demo2 {
             class Parent{
 
             void m1(){
-                System.out.println("Parent m1");
+                System.out.println("GrandParent m1");
             }
             void m2(){
-            System.out.println("Both Parent and Child m2");
+            System.out.println("Both GrandParent and Child m2");
 
             }
 
@@ -79,7 +79,7 @@ public class Demo2 {
         class Child extends Parent{
 
             void m2(){
-            System.out.println("Both Parent and Child m2");
+            System.out.println("Both GrandParent and Child m2");
             }
 
             void m3(){

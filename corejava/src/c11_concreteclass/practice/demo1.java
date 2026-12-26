@@ -27,7 +27,7 @@ class Main {
         c.start();
         c.stop();
 
-        // Parent reference, work object
+        // GrandParent reference, work object
         demo1 d = new car();
 
         d.stop();

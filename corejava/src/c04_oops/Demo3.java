@@ -5,7 +5,7 @@ public class Demo3 {
         class Parent1{
             int commonVariable = 100;
             void m1(){
-                System.out.println("Parent m1");
+                System.out.println("GrandParent m1");
             }
             void commonMethod(){
                 System.out.println("commonMethod of parent");

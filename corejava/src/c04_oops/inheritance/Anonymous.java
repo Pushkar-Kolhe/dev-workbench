@@ -16,7 +16,7 @@ public class Anonymous {
     }
 }
 
-    /*class Child extends Parent{
+    /*class Child extends GrandParent{
         void show(){
             System.out.println("This is the method 2");
         }*/
