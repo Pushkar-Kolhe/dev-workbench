@@ -1,17 +1,19 @@
 package FourPillarsofOOPS.Inheritance;
-
+//outer class
 public class Encapsulation {
     //FOUR PILLAR OF OOPS ARE
     // 1)Encapsulation=Data Hiding
-    // 2)Abstraction=Hiding Complexity
+    // 2)Remote=Hiding Complexity
     // 3)Ploymorphism = multiple beahviours
     // 4)Inhertinace = code reusability
 
     static class Student {
+        //Inner class
         private int age;
         private String name;
 
         public void setAge(int age) {
+            //methods
             if (age > 0) {
                 this.age = age;
             }
@@ -37,8 +39,8 @@ public class Encapsulation {
         object1.setAge(-6);
 
         object1.setName("Pushakr");
-//           Encapsulation.Student object2  =
-//                   new Encapsulation.Student();
+//           Encapsulation.compactimmutable object2  =
+//                   new Encapsulation.compactimmutable();
 //           obj
 
         System.out.println(object1.getAge());

@@ -3,7 +3,7 @@ package constructors;
 public class constructoroverloading {
     //CONSTRUCTOROVERLOADING
     // Concept: Having multiple constructors in the same class with different parameter lists.
-    //Real-world example: Sometimes you want to create a Student using only a name.
+    //Real-world example: Sometimes you want to create a compactimmutable using only a name.
     // Sometimes you want to provide both name and age.
 
     String name ;
