@@ -1,4 +1,4 @@
-package Java8Features.FuntionalInterface;
+package Java8Features.MethodReference;
 
 public class demo3 {
     static void Apple(){

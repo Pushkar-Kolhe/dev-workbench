@@ -1,4 +1,4 @@
-package oops.inheritanceexamples.multiple;
+package FourPillarsofOOPS.oops.inheritanceexamples.multiple;
 
 class Child implements Father, Mother {
 

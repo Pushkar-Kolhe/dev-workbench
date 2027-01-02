@@ -1,4 +1,4 @@
-package oops.inheritanceexamples.hybrid;
+package FourPillarsofOOPS.oops.inheritanceexamples.hybrid;
 
 public class HybridStudent {    // (GrandParent class)
 

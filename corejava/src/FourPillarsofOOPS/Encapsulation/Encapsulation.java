@@ -1,8 +1,8 @@
-package FourPillarsofOOPS.Inheritance;
+package FourPillarsofOOPS.Encapsulation;
 //outer class
 public class Encapsulation {
     //FOUR PILLAR OF OOPS ARE
-    // 1)Encapsulation=Data Hiding
+    // 1)Encapsulation=Data Hiding (getter + setter)
     // 2)Remote=Hiding Complexity
     // 3)Ploymorphism = multiple beahviours
     // 4)Inhertinace = code reusability

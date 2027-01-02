@@ -1,4 +1,4 @@
-package oops.inheritanceexamples.hybrid;
+package FourPillarsofOOPS.oops.inheritanceexamples.hybrid;
 
 public interface work {
     //COMBINATION OF MULTIPLE AND ANY OTHER WE USEING HIERARCHICAL
