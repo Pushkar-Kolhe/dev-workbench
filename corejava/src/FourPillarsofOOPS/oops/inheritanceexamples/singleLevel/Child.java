@@ -1,4 +1,4 @@
-package oops.inheritanceexamples.singleLevel;
+package FourPillarsofOOPS.oops.inheritanceexamples.singleLevel;
 
 public class Child extends Parent{
     void show (){

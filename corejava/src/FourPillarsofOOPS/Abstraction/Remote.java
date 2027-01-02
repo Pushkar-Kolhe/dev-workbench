@@ -1,4 +1,4 @@
-package FourPillarsofOOPS.Inheritance;
+package FourPillarsofOOPS.Abstraction;
 // ABSTARCTION
 //Hiding complex data and  Hiding implementation details
 // EX:- ATM

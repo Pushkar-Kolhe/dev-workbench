@@ -1,4 +1,4 @@
-package FourPillarsofOOPS.Inheritance;
+package FourPillarsofOOPS.Polymorphism;
 
 public class Polymorphism {
     Polymorphism(int a ,int b){

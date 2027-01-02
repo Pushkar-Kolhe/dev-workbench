@@ -1,4 +1,4 @@
-package oops.inheritanceexamples.multiple;
+package FourPillarsofOOPS.oops.inheritanceexamples.multiple;
 
 //public class GrandParent {}        DIAMOND PROBLEM
 //class B extends GrandParent{}       no class support only interface
